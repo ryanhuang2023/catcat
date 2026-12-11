@@ -1,0 +1,14 @@
+- ui-ux-pro-max (2)
+  - 來源：https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+  - 本地：.opencode/skills/ui-ux-pro-max/
+  - 功能說明：UI/UX 設計智慧 skill；用於設計/審查/修正網頁與介面（版面、配色、字體、互動、響應式、無障礙、圖表、各技術棧實作），內含可搜尋的樣式/配色/字體/UX 規則等資料。
+
+- improve-animations (4)
+  - 來源：https://github.com/emilkowalski/skills/tree/main/skills/improve-animations
+  - 本地：.opencode/skills/improve-animations/
+  - 功能說明：以動效顧問角度盤點動畫/motion，產出優先級稽核與可執行修正計畫（偏規劃），依據 Emil Kowalski 的動畫原則，用於改善過渡、回饋與動效品質。
+
+- light-dark-mode（佈景切換，第 3 個）
+  - 來源：https://github.com/mgifford/accessibility-skills/tree/main/skills/light-dark-mode
+  - 本地：.opencode/skills/light-dark-mode/
+  - 功能說明：無障礙 light/dark mode 實作指引；要求提供 System/Light/Dark 三選項、尊重系統偏好、避免 hover/focus 預覽切換，並確保兩種主題與對比/可及性符合 WCAG 2.2 AA。
